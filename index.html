@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tomahawk 3D | Custom 3D Printing</title>
+<meta name="description" content="Indigenous-owned custom 3D printing, Canadian made. Send a file or an idea and get a quote. Collectibles, gifts, decor and custom prints. Pickup, local delivery and shipping.">
+<meta property="og:title" content="Tomahawk 3D | Custom 3D Printing">
+<meta property="og:description" content="Indigenous-owned custom 3D printing, Canadian made. Send a file or an idea and get a quote.">
+<meta property="og:image" content="https://www.tomahawk3d.ca/symbol-orange.png">
+<meta property="og:url" content="https://www.tomahawk3d.ca/">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a small maker's front door
+   IDEA a print bed: stacked layer lines in the brand's orange, the tomahawk mark built from them
+   PICTURE the orange tomahawk symbol tile, framed by layer-line stripes
+   COLOUR off-white #F7F5F2 ground, near-black #1B1A1F ink and header, burnt orange #B8481C accent
+   TYPE Barlow Condensed 800 display (matches the logo) + Barlow text
+   LAYOUT laptop: dark logo band, then headline+actions left and symbol right; phone: logo, headline, symbol, buttons, links */
+:root{color-scheme:light dark;--bg:light-dark(#f7f5f2,#141317);--ink:light-dark(#1b1a1f,#f3f1ee);--soft:light-dark(#4a4750,#bdb9c2);--card:light-dark(#ffffff,#1f1e24);--line:light-dark(#e2ddd6,#2e2c34);--or:#b8481c;--or2:light-dark(#b8481c,#d9602f);--dark:#1b1a1f}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+header.band{background:var(--dark);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 22px);padding-bottom:22px;background-image:repeating-linear-gradient(0deg,transparent 0 9px,rgba(255,255,255,.035) 9px 10px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header img{width:clamp(200px,32vw,300px);height:auto;display:block}
+header .tag{color:#d6d2cc;font:600 14px/1.2 Barlow,sans-serif;letter-spacing:.02em}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:center}
+h1{font:800 clamp(44px,6.4vw,76px)/1 "Barlow Condensed",Impact,sans-serif;letter-spacing:-.01em;margin:0 0 18px;text-transform:uppercase}
+h1 span{color:var(--or2)}
+.lead{font-size:clamp(18px,1.8vw,21px);color:var(--soft);max-width:34em;margin:0 0 26px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:10px;font:700 19px/1 "Barlow Condensed",sans-serif;letter-spacing:.03em;text-transform:uppercase;text-decoration:none;transition:transform .15s,background .15s}
+.btn.main{background:var(--or);color:#fff}
+.btn.main:hover{background:#9e3c16;transform:translateY(-1px)}
+.btn.alt{border:2px solid var(--ink);color:var(--ink)}
+.btn.alt:hover{background:var(--ink);color:var(--bg)}
+.mail{font-size:15px;color:var(--soft);margin-top:12px}
+.mail b{color:var(--ink);white-space:nowrap}
+.pic{position:relative;aspect-ratio:1;border-radius:18px;overflow:hidden;background:var(--or);box-shadow:0 0 0 10px var(--bg),0 0 0 12px var(--line)}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.pic::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 13px,rgba(0,0,0,.06) 13px 14px);pointer-events:none}
+.badge{position:absolute;left:16px;bottom:16px;background:var(--dark);color:#f7f5f2;font:700 15px/1 "Barlow Condensed",sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:10px 14px;border-radius:8px;z-index:1}
+h2{font:800 clamp(30px,3.6vw,42px)/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:0 0 22px}
+.links .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:start}
+.linklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.lk{display:flex;align-items:center;gap:14px;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;min-height:64px;transition:border-color .15s,transform .15s}
+.lk:hover{border-color:var(--or);transform:translateY(-1px)}
+.lk svg{width:26px;height:26px;flex:none;color:var(--or2)}
+.lk b{display:block;font:700 19px/1.1 "Barlow Condensed",sans-serif;letter-spacing:.02em;text-transform:uppercase}
+.lk small{color:var(--soft);font-size:14px;overflow-wrap:anywhere}
+.lk.soon{opacity:.6;pointer-events:none}
+.how{background:var(--dark);color:#f3f1ee}
+.how h2{color:#fff}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.4vw,28px);list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{position:relative;padding:22px 22px 24px;border-top:6px solid var(--or);background:rgba(255,255,255,.04);border-radius:0 0 12px 12px}
+.steps li::before{counter-increment:s;content:counter(s);display:block;font:800 54px/1 "Barlow Condensed",sans-serif;color:var(--or2);margin-bottom:8px}
+.steps h3{font:700 22px/1.15 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:0 0 8px;color:#fff}
+.steps p{margin:0;color:#cfcbd3;font-size:16px}
+.what .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.what .intro{grid-column:1/-1;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:end}
+.what .intro p{margin:0;color:var(--soft);max-width:36em}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;border-left:6px solid var(--or)}
+.tile b{display:block;font:700 21px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin-bottom:6px}
+.tile span{color:var(--soft);font-size:15px}
+.ship{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.ship span{background:color-mix(in srgb,var(--or) 14%,transparent);color:var(--ink);border-radius:999px;padding:8px 14px;font-weight:600;font-size:15px}
+footer.band{border-top:1px solid var(--line);padding-block:28px;font-size:15px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+footer b{color:var(--ink)}
+@media(max-width:860px){.hero .wrap,.links .wrap{grid-template-columns:minmax(0,1fr)}.what .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.pic{max-width:420px;width:100%}}
+@media(max-width:600px){.steps{grid-template-columns:minmax(0,1fr)}.linklist{grid-template-columns:minmax(0,1fr)}.btn{flex:1 1 100%}header .tag{display:none}.hero .wrap{gap:22px}.pic{order:-1;max-width:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+
+<header class="band">
+  <div class="wrap">
+    <img src="logo-white.png" alt="Tomahawk 3D">
+    <span class="tag">Indigenous-owned · Canadian made</span>
+  </div>
+</header>
+
+<section class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Your file or your idea, <span>printed.</span></h1>
+      <p class="lead">Indigenous-owned custom 3D printing. Send your own design, a licensed model or just an idea, and get a clear quote.</p>
+      <div class="actions">
+        <a class="btn main" href="mailto:hello@tomahawk3d.ca?subject=Quote%20request&body=What%20would%20you%20like%20printed%3F%0ASize%3A%0AColour(s)%3A%0AQuantity%3A%0APickup%2C%20delivery%20or%20shipping%3A%0A%0A(Attach%20your%20file%20or%20photos%20if%20you%20have%20them.)">Get a quote</a>
+        <a class="btn alt" href="https://www.instagram.com/tomahawk3dmanufacturing">See our prints</a>
+      </div>
+      <p class="mail">Email <b>hello@tomahawk3d.ca</b> with your file, size, colour and quantity.</p>
+    </div>
+    <div class="pic">
+      <img src="symbol-orange.png" alt="Tomahawk 3D symbol">
+    </div>
+  </div>
+</section>
+
+<section class="band links">
+  <div class="wrap">
+    <div>
+      <h2>Find us</h2>
+      <p class="lead" style="margin:0">New prints, finished custom orders and what's on the printer this week.</p>
+    </div>
+    <div class="linklist">
+      <a class="lk" href="https://www.instagram.com/tomahawk3dmanufacturing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span><b>Instagram</b><small>@tomahawk3dmanufacturing</small></span></a>
+      <a class="lk" href="https://www.facebook.com/profile.php?id=61597332082013"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.2V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.2-.6.6-.6z"/></svg><span><b>Facebook</b><small>Tomahawk 3D</small></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band how">
+  <div class="wrap">
+    <h2>How custom orders work</h2>
+    <ol class="steps">
+      <li><h3>Send it over</h3><p>Your own design file, a licensed model you've bought, or an idea with a photo or sketch. Add size, colour and quantity.</p></li>
+      <li><h3>Get your quote</h3><p>A clear price and timeline, based on print time, material and finishing. Questions about the file get sorted here.</p></li>
+      <li><h3>Deposit, then print</h3><p>A 50% deposit starts the job. Pay the rest at pickup, delivery or before shipping.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band what">
+  <div class="wrap">
+    <div class="intro">
+      <h2 style="margin:0">What we print</h2>
+      <p>Every piece is checked by hand before it leaves the shop.</p>
+    </div>
+    <div class="tile"><b>Collectibles</b><span>Figures, busts and display pieces.</span></div>
+    <div class="tile"><b>Articulated toys</b><span>Flexible, print-in-place animals and dragons.</span></div>
+    <div class="tile"><b>Gifts &amp; decor</b><span>Signs, key holders, wall art and lamps, with names and colours you choose.</span></div>
+    <div class="tile"><b>Custom prints</b><span>Your file or idea, from multi-part builds to prototypes.</span></div>
+    <div class="ship" style="grid-column:1/-1"><span>Pickup</span><span>Local delivery</span><span>Shipping across Canada</span></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <span><b>Tomahawk 3D</b> · operated by Tomahawk Manufacturing</span>
+    <span>hello@tomahawk3d.ca · © 2026</span>
+  </div>
+</footer>
+
+</body>
+</html>
