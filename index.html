@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tomahawk 3D | Custom 3D Printing</title>
-<meta name="description" content="Indigenous-owned custom 3D printing, Canadian made. Send a file or an idea and get a quote. Collectibles, gifts, decor and custom prints. Pickup, local delivery and shipping.">
-<meta property="og:title" content="Tomahawk 3D | Custom 3D Printing">
+<title>Tomahawk 3D | Custom 3D Printing in Winnipeg</title>
+<meta name="description" content="Indigenous-owned custom 3D printing in Winnipeg, Manitoba. Send a file or an idea and get a quote. Collectibles, gifts, decor and custom prints. Pickup, local delivery and shipping.">
+<meta property="og:title" content="Tomahawk 3D | Custom 3D Printing in Winnipeg">
 <meta property="og:description" content="Indigenous-owned custom 3D printing, Canadian made. Send a file or an idea and get a quote.">
 <meta property="og:image" content="https://www.tomahawk3d.ca/symbol-orange.png">
 <meta property="og:url" content="https://www.tomahawk3d.ca/">
@@ -76,58 +76,97 @@ h2{font:800 clamp(30px,3.6vw,42px)/1.05 "Barlow Condensed",sans-serif;text-trans
 footer.band{border-top:1px solid var(--line);padding-block:28px;font-size:15px;color:var(--soft)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
 footer b{color:var(--ink)}
+.shop .intro{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:end;margin-bottom:22px}
+.shop .intro p{margin:0;color:var(--soft);max-width:36em}
+.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.prod{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.prod img{width:100%;height:auto;aspect-ratio:1;display:block;background:#d9d4cd}
+.pi{display:flex;justify-content:space-between;align-items:start;gap:10px;padding:14px 16px 6px}
+.pi b{display:block;font:700 20px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.pi span{color:var(--soft);font-size:14px}
+.pi em{font:800 22px/1 "Barlow Condensed",sans-serif;font-style:normal;color:var(--or2);white-space:nowrap}
+.prod a{margin:8px 16px 16px;display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:9px;background:var(--or);color:#fff;text-decoration:none;font:700 17px/1 "Barlow Condensed",sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.prod a:hover{background:#9e3c16}
+.note{font-size:13px;color:var(--soft);margin:16px 0 0}
+@media(max-width:860px){.prods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.prods{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){.hero .wrap,.links .wrap{grid-template-columns:minmax(0,1fr)}.what .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.pic{max-width:420px;width:100%}}
 @media(max-width:600px){.steps{grid-template-columns:minmax(0,1fr)}.linklist{grid-template-columns:minmax(0,1fr)}.btn{flex:1 1 100%}header .tag{display:none}.hero .wrap{gap:22px}.pic{order:-1;max-width:none}}
+header.top{position:sticky;top:0;z-index:10;padding-top:calc(env(safe-area-inset-top,0px) + 14px);padding-bottom:14px}
+header.top img{width:clamp(150px,20vw,210px)}
+header nav{display:flex;gap:clamp(14px,2.4vw,30px)}
+header nav a{color:#e9e5df;text-decoration:none;font:700 17px/1 "Barlow Condensed",sans-serif;letter-spacing:.05em;text-transform:uppercase}
+header nav a:hover{color:#f08a5d}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+.mail a{color:var(--or2);font-weight:600}
+.faq .qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.faq summary{cursor:pointer;font:700 19px/1.2 "Barlow Condensed",sans-serif;text-transform:uppercase;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";color:var(--or2);font-size:24px;line-height:.8}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:10px 0 0;color:var(--soft);font-size:16px}
+.links .wrap{grid-template-columns:minmax(0,1fr)!important;gap:18px!important}.linklist{grid-template-columns:repeat(3,minmax(0,1fr))!important}.links h2{margin-bottom:8px}
+footer .wrap>div{line-height:1.6}
+@media(max-width:860px){.faq .qs{grid-template-columns:minmax(0,1fr)}.linklist{grid-template-columns:minmax(0,1fr)!important}}
+@media(max-width:600px){.hero .pic{max-width:none!important;box-shadow:none;border-radius:14px}header nav{width:100%;justify-content:space-between}header nav a{font-size:15px}header.top .wrap{gap:10px}}
+.hero .pic{background:#d9d4cd;aspect-ratio:4/3}.hero .pic::after{display:none}
+.howlead{color:#cfcbd3!important;margin:-8px 0 24px!important}
+@media(prefers-color-scheme:dark){.how{background:#24222a}}
+:root[data-theme=dark] .how{background:#24222a}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-
-
-<header class="band">
+<header class="band top">
   <div class="wrap">
-    <img src="logo-white.png" alt="Tomahawk 3D">
-    <span class="tag">Indigenous-owned · Canadian made</span>
+    <a href="#top" class="brand"><img src="logo-white.png" alt="Tomahawk 3D"></a>
+    <nav><a href="#shop">Shop</a><a href="#custom">Custom orders</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
 
-<section class="band hero">
+<section class="band hero" id="top">
   <div class="wrap">
     <div>
       <h1>Your file or your idea, <span>printed.</span></h1>
-      <p class="lead">Indigenous-owned custom 3D printing. Send your own design, a licensed model or just an idea, and get a clear quote.</p>
+      <p class="lead">Indigenous-owned custom 3D printing in Winnipeg. Send your own design, a licensed model or just an idea, and get a clear quote.</p>
       <div class="actions">
         <a class="btn main" href="mailto:hello@tomahawk3d.ca?subject=Quote%20request&body=What%20would%20you%20like%20printed%3F%0ASize%3A%0AColour(s)%3A%0AQuantity%3A%0APickup%2C%20delivery%20or%20shipping%3A%0A%0A(Attach%20your%20file%20or%20photos%20if%20you%20have%20them.)">Get a quote</a>
-        <a class="btn alt" href="https://www.instagram.com/tomahawk3dmanufacturing">See our prints</a>
+        <a class="btn alt" href="#shop">Shop the collection</a>
       </div>
-      <p class="mail">Email <b>hello@tomahawk3d.ca</b> with your file, size, colour and quantity.</p>
+      <p class="mail">Or message us on <a href="https://ig.me/m/tomahawk3dmanufacturing">Instagram</a> or <a href="https://m.me/61597332082013">Facebook</a>.</p>
     </div>
     <div class="pic">
-      <img src="symbol-orange.png" alt="Tomahawk 3D symbol">
+      <img src="p-hero.webp" alt="Flexi snake, lizard, octopus, T-rex keychain and spiral fidget, 3D printed" width="960" height="720">
     </div>
   </div>
 </section>
 
-<section class="band links">
+<section class="band shop" id="shop">
   <div class="wrap">
-    <div>
-      <h2>Find us</h2>
-      <p class="lead" style="margin:0">New prints, finished custom orders and what's on the printer this week.</p>
+    <div class="intro">
+      <h2 style="margin:0">Starter collection</h2>
+      <p>Small flexi toys and fidgets, printed to order in black, white, grey or red. Any 3 small flexis for C$20. Flexi toys contain small parts and are not for children under 3.</p>
     </div>
-    <div class="linklist">
-      <a class="lk" href="https://www.instagram.com/tomahawk3dmanufacturing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span><b>Instagram</b><small>@tomahawk3dmanufacturing</small></span></a>
-      <a class="lk" href="https://www.facebook.com/profile.php?id=61597332082013"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.2V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.2-.6.6-.6z"/></svg><span><b>Facebook</b><small>Tomahawk 3D</small></span></a>
+    <div class="prods">
+      <article class="prod"><img src="p-snakey.webp" alt="Flexi Snake, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Flexi Snake</b><span>About 6 cm</span></div><em>C$8</em></div><a href="mailto:hello@tomahawk3d.ca?subject=Order%3A%20Flexi%20Snake&body=Colour%20%28black%2C%20white%2C%20grey%20or%20red%29%3A%0AQuantity%3A%0APickup%2C%20delivery%20or%20shipping%3A%0A">Order</a></article>
+      <article class="prod"><img src="p-lizard.webp" alt="Flexi Lizard, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Flexi Lizard</b><span>About 4.5 cm</span></div><em>C$8</em></div><a href="mailto:hello@tomahawk3d.ca?subject=Order%3A%20Flexi%20Lizard&body=Colour%20%28black%2C%20white%2C%20grey%20or%20red%29%3A%0AQuantity%3A%0APickup%2C%20delivery%20or%20shipping%3A%0A">Order</a></article>
+      <article class="prod"><img src="p-axolotl.webp" alt="Flexi Axolotl, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Flexi Axolotl</b><span>About 4.5 cm</span></div><em>C$8</em></div><a href="mailto:hello@tomahawk3d.ca?subject=Order%3A%20Flexi%20Axolotl&body=Colour%20%28black%2C%20white%2C%20grey%20or%20red%29%3A%0AQuantity%3A%0APickup%2C%20delivery%20or%20shipping%3A%0A">Order</a></article>
+      <article class="prod"><img src="p-rex.webp" alt="Flexi T-Rex Keychain, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Flexi T-Rex Keychain</b><span>About 8.5 cm</span></div><em>C$12</em></div><a href="mailto:hello@tomahawk3d.ca?subject=Order%3A%20Flexi%20T-Rex%20Keychain&body=Colour%20%28black%2C%20white%2C%20grey%20or%20red%29%3A%0AQuantity%3A%0APickup%2C%20delivery%20or%20shipping%3A%0A">Order</a></article>
+      <article class="prod"><img src="p-octopus.webp" alt="Articulated Octopus, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Articulated Octopus</b><span>About 8 cm across</span></div><em>C$16</em></div><a href="mailto:hello@tomahawk3d.ca?subject=Order%3A%20Articulated%20Octopus&body=Colour%20%28black%2C%20white%2C%20grey%20or%20red%29%3A%0AQuantity%3A%0APickup%2C%20delivery%20or%20shipping%3A%0A">Order</a></article>
+      <article class="prod"><img src="p-fidget.webp" alt="Spiral Cone Fidget, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Spiral Cone Fidget</b><span>About 8.5 cm tall · any two colours</span></div><em>C$20</em></div><a href="mailto:hello@tomahawk3d.ca?subject=Order%3A%20Spiral%20Cone%20Fidget&body=Colour%20%28black%2C%20white%2C%20grey%20or%20red%29%3A%0AQuantity%3A%0APickup%2C%20delivery%20or%20shipping%3A%0A">Order</a></article>
     </div>
+    <p class="note">Images are renders of the actual print files. Designs by Amanda Roos (CC0), LukesWorkshopBuilds (CC BY-SA 4.0), Timmy_1293 (CC BY-ND 4.0) and rangido (CC BY 4.0), via MakerWorld.</p>
   </div>
 </section>
 
-<section class="band how">
+<section class="band how" id="custom">
   <div class="wrap">
     <h2>How custom orders work</h2>
+    <p class="lead howlead">Custom prints start at C$15. Most small jobs come in between C$15 and C$40.</p>
     <ol class="steps">
       <li><h3>Send it over</h3><p>Your own design file, a licensed model you've bought, or an idea with a photo or sketch. Add size, colour and quantity.</p></li>
       <li><h3>Get your quote</h3><p>A clear price and timeline, based on print time, material and finishing. Questions about the file get sorted here.</p></li>
-      <li><h3>Deposit, then print</h3><p>A 50% deposit starts the job. Pay the rest at pickup, delivery or before shipping.</p></li>
+      <li><h3>Deposit, then print</h3><p>A 50% deposit by e-Transfer starts the job. The balance is due before pickup, delivery or shipping.</p></li>
     </ol>
   </div>
 </section>
@@ -136,20 +175,51 @@ footer b{color:var(--ink)}
   <div class="wrap">
     <div class="intro">
       <h2 style="margin:0">What we print</h2>
-      <p>Every piece is checked by hand before it leaves the shop.</p>
+      <p>Beyond the collection, we can print to order in any of these. Every piece is checked by hand before it leaves the shop.</p>
     </div>
     <div class="tile"><b>Collectibles</b><span>Figures, busts and display pieces.</span></div>
-    <div class="tile"><b>Articulated toys</b><span>Flexible, print-in-place animals and dragons.</span></div>
-    <div class="tile"><b>Gifts &amp; decor</b><span>Signs, key holders, wall art and lamps, with names and colours you choose.</span></div>
+    <div class="tile"><b>Articulated toys</b><span>Flexible, print-in-place animals and creatures.</span></div>
+    <div class="tile"><b>Gifts &amp; decor</b><span>Signs, key holders, wall art and planters, with names and colours you choose.</span></div>
     <div class="tile"><b>Custom prints</b><span>Your file or idea, from multi-part builds to prototypes.</span></div>
-    <div class="ship" style="grid-column:1/-1"><span>Pickup</span><span>Local delivery</span><span>Shipping across Canada</span></div>
+    <div class="ship" style="grid-column:1/-1"><span>Pickup in Winnipeg</span><span>Delivery in Winnipeg</span><span>Delivery across Canada</span></div>
+  </div>
+</section>
+
+<section class="band faq" id="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <div class="qs">
+      <details><summary>What files can you print?</summary><p>STL, 3MF, OBJ or STEP. No file? Send a photo, sketch or link to a model and we'll tell you what's possible.</p></details>
+      <details><summary>How big can you print?</summary><p>Each printed piece can be up to 25 × 25 × 25 cm, the size of our printer's build area. Bigger items are split into parts that each fit and joined after printing, so the finished size depends on how the model divides. We confirm this when we quote.</p></details>
+      <details><summary>What materials and colours?</summary><p>PLA in black, white, grey and red is kept in stock. Other colours, and materials like PETG or TPU, can be ordered in for your job, which may add cost and time.</p></details>
+      <details><summary>How long does it take?</summary><p>Catalogue items are printed to order and are usually ready within a week, plus shipping time if mailed. Custom jobs get a timeline with the quote.</p></details>
+      <details><summary>How do I pay?</summary><p>By Interac e-Transfer. Custom jobs start with a 50% deposit, with the balance due before pickup, delivery or shipping.</p></details>
+      <details><summary>Pickup, delivery or shipping?</summary><p>Pickup and delivery are available in Winnipeg. We also deliver anywhere in Canada by mail, with shipping quoted on your order.</p></details>
+      <details><summary>Is there anything you won't print?</summary><p>Trademarked characters or brand logos without permission, and weapons or weapon parts. If you're not sure, ask.</p></details>
+      <details><summary>What if something arrives broken?</summary><p>If your order arrives broken or isn't what you ordered, send us a photo within 7 days and we'll reprint it.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band links" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Get in touch</h2>
+      <p class="lead" style="margin:0">Email for quotes and orders, or message us wherever you follow along.</p>
+    </div>
+    <div class="linklist">
+      <a class="lk" href="mailto:hello@tomahawk3d.ca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><b>Email</b><small>hello@tomahawk3d.ca</small></span></a>
+      <a class="lk" href="https://www.instagram.com/tomahawk3dmanufacturing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span><b>Instagram</b><small>@tomahawk3dmanufacturing</small></span></a>
+      <a class="lk" href="https://www.facebook.com/profile.php?id=61597332082013"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.2V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.2-.6.6-.6z"/></svg><span><b>Facebook</b><small>Tomahawk 3D</small></span></a>
+    </div>
   </div>
 </section>
 
 <footer class="band">
   <div class="wrap">
-    <span><b>Tomahawk 3D</b> · operated by Tomahawk Manufacturing</span>
-    <span>hello@tomahawk3d.ca · © 2026</span>
+    <div><b>Tomahawk 3D</b> · operated by Tomahawk Manufacturing<br>Indigenous-owned · Winnipeg, Manitoba</div>
+    <div>Payment by Interac e-Transfer<br>Arrived broken or wrong? We reprint it.</div>
+    <div>hello@tomahawk3d.ca<br>© 2026 Tomahawk Manufacturing</div>
   </div>
 </footer>
 
