@@ -113,6 +113,18 @@ footer .wrap>div{line-height:1.6}
 .howlead{color:#cfcbd3!important;margin:-8px 0 24px!important}
 @media(prefers-color-scheme:dark){.how{background:#24222a}}
 :root[data-theme=dark] .how{background:#24222a}
+.pic.show{position:relative;background:#d9d4cd;aspect-ratio:4/3}
+.pic.show .slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.1s ease}
+.pic.show .slide.on{opacity:1}
+.pic.show .slide img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.04);transition:transform 6s linear}
+.pic.show .slide.on img{transform:scale(1)}
+.pic.show figcaption{position:absolute;left:14px;bottom:14px;background:rgba(27,26,31,.82);color:#f7f5f2;font:700 14px/1 "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:9px 12px;border-radius:7px}
+.pic.show .dots{position:absolute;right:14px;bottom:16px;display:flex;gap:7px;z-index:2}
+.pic.show .dots button{width:9px;height:9px;padding:0;border-radius:99px;border:0;background:rgba(27,26,31,.35);cursor:pointer;transition:width .3s,background .3s}
+.pic.show .dots button.on{width:24px;background:var(--or)}
+.linklist{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+@media(max-width:600px){.linklist{grid-template-columns:minmax(0,1fr)!important}}
+@media(prefers-reduced-motion:reduce){.pic.show .slide,.pic.show .slide img{transition:none;transform:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -130,13 +142,17 @@ footer .wrap>div{line-height:1.6}
       <h1>Your file or your idea, <span>printed.</span></h1>
       <p class="lead">Indigenous-owned custom 3D printing in Winnipeg. Send your own design, a licensed model or just an idea, and get a clear quote.</p>
       <div class="actions">
-        <a class="btn main" href="mailto:hello@tomahawk3d.ca?subject=Quote%20request&body=What%20would%20you%20like%20printed%3F%0ASize%3A%0AColour(s)%3A%0AQuantity%3A%0APickup%2C%20delivery%20or%20shipping%3A%0A%0A(Attach%20your%20file%20or%20photos%20if%20you%20have%20them.)">Get a quote</a>
+        <a class="btn main" href="https://tally.so/r/9ND2zK" data-tally-open="9ND2zK" data-tally-layout="modal" data-tally-width="560" data-tally-overlay="1">Get a quote</a>
         <a class="btn alt" href="#shop">Shop the collection</a>
       </div>
-      <p class="mail">Or message us on <a href="https://ig.me/m/tomahawk3dmanufacturing">Instagram</a> or <a href="https://m.me/61597332082013">Facebook</a>.</p>
+      <p class="mail">Or email <a href="mailto:hello@tomahawk3d.ca">hello@tomahawk3d.ca</a>, or message us on <a href="https://ig.me/m/tomahawk3dmanufacturing">Instagram</a> or <a href="https://m.me/61597332082013">Facebook</a>.</p>
     </div>
-    <div class="pic">
-      <img src="p-hero.webp" alt="Flexi snake, lizard, octopus, T-rex keychain and spiral fidget, 3D printed" width="960" height="720">
+    <div class="pic show" aria-roledescription="carousel" aria-label="Featured prints">
+      <figure class="slide on"><img src="p-hero.webp" alt="Flexi snake, lizard, octopus, T-rex keychain and spiral fidget, 3D printed" width="960" height="720"><figcaption>The starter collection</figcaption></figure>
+      <figure class="slide"><img src="p-hero-trio.webp" alt="Flexi snakes, lizard and axolotl in red, black, white and grey" width="960" height="720" loading="lazy"><figcaption>Flexi snakes, lizards &amp; axolotls</figcaption></figure>
+      <figure class="slide"><img src="p-hero-lineup.webp" alt="Four flexi snakes in red, black, white and grey" width="960" height="720" loading="lazy"><figcaption>Four colours in stock</figcaption></figure>
+      <figure class="slide"><img src="p-hero-duo.webp" alt="Articulated octopus, spiral cone fidget and T-rex keychain" width="960" height="720" loading="lazy"><figcaption>Fidgets &amp; desk pets</figcaption></figure>
+      <div class="dots"><button type="button" aria-label="Show image 1" class="on"></button><button type="button" aria-label="Show image 2"></button><button type="button" aria-label="Show image 3"></button><button type="button" aria-label="Show image 4"></button></div>
     </div>
   </div>
 </section>
@@ -148,12 +164,12 @@ footer .wrap>div{line-height:1.6}
       <p>Small flexi toys and fidgets, printed to order in black, white, grey or red. Any 3 small flexis for C$20. Flexi toys contain small parts and are not for children under 3.</p>
     </div>
     <div class="prods">
-      <article class="prod"><img src="p-snakey.webp" alt="Flexi Snake, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Flexi Snake</b><span>About 6 cm</span></div><em>C$8</em></div><a href="mailto:hello@tomahawk3d.ca?subject=Order%3A%20Flexi%20Snake&body=Colour%20%28black%2C%20white%2C%20grey%20or%20red%29%3A%0AQuantity%3A%0APickup%2C%20delivery%20or%20shipping%3A%0A">Order</a></article>
-      <article class="prod"><img src="p-lizard.webp" alt="Flexi Lizard, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Flexi Lizard</b><span>About 4.5 cm</span></div><em>C$8</em></div><a href="mailto:hello@tomahawk3d.ca?subject=Order%3A%20Flexi%20Lizard&body=Colour%20%28black%2C%20white%2C%20grey%20or%20red%29%3A%0AQuantity%3A%0APickup%2C%20delivery%20or%20shipping%3A%0A">Order</a></article>
-      <article class="prod"><img src="p-axolotl.webp" alt="Flexi Axolotl, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Flexi Axolotl</b><span>About 4.5 cm</span></div><em>C$8</em></div><a href="mailto:hello@tomahawk3d.ca?subject=Order%3A%20Flexi%20Axolotl&body=Colour%20%28black%2C%20white%2C%20grey%20or%20red%29%3A%0AQuantity%3A%0APickup%2C%20delivery%20or%20shipping%3A%0A">Order</a></article>
-      <article class="prod"><img src="p-rex.webp" alt="Flexi T-Rex Keychain, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Flexi T-Rex Keychain</b><span>About 8.5 cm</span></div><em>C$12</em></div><a href="mailto:hello@tomahawk3d.ca?subject=Order%3A%20Flexi%20T-Rex%20Keychain&body=Colour%20%28black%2C%20white%2C%20grey%20or%20red%29%3A%0AQuantity%3A%0APickup%2C%20delivery%20or%20shipping%3A%0A">Order</a></article>
-      <article class="prod"><img src="p-octopus.webp" alt="Articulated Octopus, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Articulated Octopus</b><span>About 8 cm across</span></div><em>C$16</em></div><a href="mailto:hello@tomahawk3d.ca?subject=Order%3A%20Articulated%20Octopus&body=Colour%20%28black%2C%20white%2C%20grey%20or%20red%29%3A%0AQuantity%3A%0APickup%2C%20delivery%20or%20shipping%3A%0A">Order</a></article>
-      <article class="prod"><img src="p-fidget.webp" alt="Spiral Cone Fidget, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Spiral Cone Fidget</b><span>About 8.5 cm tall · any two colours</span></div><em>C$20</em></div><a href="mailto:hello@tomahawk3d.ca?subject=Order%3A%20Spiral%20Cone%20Fidget&body=Colour%20%28black%2C%20white%2C%20grey%20or%20red%29%3A%0AQuantity%3A%0APickup%2C%20delivery%20or%20shipping%3A%0A">Order</a></article>
+      <article class="prod"><img src="p-snakey.webp" alt="Flexi Snake, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Flexi Snake</b><span>About 6 cm</span></div><em>C$8</em></div><a href="https://tally.so/r/9ND2zK" data-tally-open="9ND2zK" data-tally-layout="modal" data-tally-width="560" data-tally-overlay="1">Order</a></article>
+      <article class="prod"><img src="p-lizard.webp" alt="Flexi Lizard, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Flexi Lizard</b><span>About 4.5 cm</span></div><em>C$8</em></div><a href="https://tally.so/r/9ND2zK" data-tally-open="9ND2zK" data-tally-layout="modal" data-tally-width="560" data-tally-overlay="1">Order</a></article>
+      <article class="prod"><img src="p-axolotl.webp" alt="Flexi Axolotl, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Flexi Axolotl</b><span>About 4.5 cm</span></div><em>C$8</em></div><a href="https://tally.so/r/9ND2zK" data-tally-open="9ND2zK" data-tally-layout="modal" data-tally-width="560" data-tally-overlay="1">Order</a></article>
+      <article class="prod"><img src="p-rex.webp" alt="Flexi T-Rex Keychain, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Flexi T-Rex Keychain</b><span>About 8.5 cm</span></div><em>C$12</em></div><a href="https://tally.so/r/9ND2zK" data-tally-open="9ND2zK" data-tally-layout="modal" data-tally-width="560" data-tally-overlay="1">Order</a></article>
+      <article class="prod"><img src="p-octopus.webp" alt="Articulated Octopus, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Articulated Octopus</b><span>About 8 cm across</span></div><em>C$16</em></div><a href="https://tally.so/r/9ND2zK" data-tally-open="9ND2zK" data-tally-layout="modal" data-tally-width="560" data-tally-overlay="1">Order</a></article>
+      <article class="prod"><img src="p-fidget.webp" alt="Spiral Cone Fidget, 3D printed" width="560" height="560" loading="lazy"><div class="pi"><div><b>Spiral Cone Fidget</b><span>About 8.5 cm tall · any two colours</span></div><em>C$20</em></div><a href="https://tally.so/r/9ND2zK" data-tally-open="9ND2zK" data-tally-layout="modal" data-tally-width="560" data-tally-overlay="1">Order</a></article>
     </div>
     <p class="note">Images are renders of the actual print files. Designs by Amanda Roos (CC0), LukesWorkshopBuilds (CC BY-SA 4.0), Timmy_1293 (CC BY-ND 4.0) and rangido (CC BY 4.0), via MakerWorld.</p>
   </div>
@@ -205,9 +221,10 @@ footer .wrap>div{line-height:1.6}
   <div class="wrap">
     <div>
       <h2>Get in touch</h2>
-      <p class="lead" style="margin:0">Email for quotes and orders, or message us wherever you follow along.</p>
+      <p class="lead" style="margin:0">Use the order form for quotes and orders, or reach us however suits you.</p>
     </div>
     <div class="linklist">
+      <a class="lk" href="https://tally.so/r/9ND2zK" data-tally-open="9ND2zK" data-tally-layout="modal" data-tally-width="560" data-tally-overlay="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><span><b>Order form</b><small>Quotes, orders &amp; file uploads</small></span></a>
       <a class="lk" href="mailto:hello@tomahawk3d.ca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><b>Email</b><small>hello@tomahawk3d.ca</small></span></a>
       <a class="lk" href="https://www.instagram.com/tomahawk3dmanufacturing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span><b>Instagram</b><small>@tomahawk3dmanufacturing</small></span></a>
       <a class="lk" href="https://www.facebook.com/profile.php?id=61597332082013"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.2V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.2-.6.6-.6z"/></svg><span><b>Facebook</b><small>Tomahawk 3D</small></span></a>
@@ -223,5 +240,15 @@ footer .wrap>div{line-height:1.6}
   </div>
 </footer>
 
+<script>
+(()=>{const box=document.querySelector('.pic.show');if(!box)return;const sl=[...box.querySelectorAll('.slide')],dt=[...box.querySelectorAll('.dots button')];let i=0,t=null;
+const go=n=>{sl[i].classList.remove('on');dt[i].classList.remove('on');i=(n+sl.length)%sl.length;sl[i].classList.add('on');dt[i].classList.add('on')};
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const play=()=>{if(!still&&!t)t=setInterval(()=>go(i+1),5000)},stop=()=>{clearInterval(t);t=null};
+dt.forEach((b,n)=>b.addEventListener('click',()=>{go(n);stop();play()}));
+box.addEventListener('mouseenter',stop);box.addEventListener('mouseleave',play);
+document.addEventListener('visibilitychange',()=>document.hidden?stop():play());play();})();
+</script>
+<script async src="https://tally.so/widgets/embed.js"></script>
 </body>
 </html>
